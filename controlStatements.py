@@ -58,7 +58,7 @@
 # for i in range(n-1,-1,-1):
 #     print(i, " -> ", name[i])
 
-# to find palindrom
+# to find palindrome
 # name="bob"
 # n=len(name)
 # rev=""
@@ -66,7 +66,9 @@
 #     rev=rev+name[i]
 # print(rev)
 # if(name==rev):
-#     print(name, "is palindrom")
+#     print(name, "is palindrome")
 # else:   
-#     print(name, "is not palindrom")
+#     print(name, "is not palindrome")
 
+# While loop
+print("hello")
