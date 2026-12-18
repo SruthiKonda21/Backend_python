@@ -288,16 +288,6 @@ print("Difference:", difference)
 # 29. to check whether two strings are reverse of each other using a single for loop.
 name1 = "hello"
 name2 = "olleh"
-n=len(name1)
-n=len(name2)
-rev=""
-for i in range(n-1,-1,-1):
-    if name1[i] != name2[n - 1 - i]:
-        print(rev)
-
-# 29. to check whether two strings are reverse of each other using a single for loop.
-name1 = "hello"
-name2 = "olleh"
 n = len(name1)
 reverse = True
 for i in range(n):
