@@ -169,41 +169,65 @@
 #         print(nums[i],"is odd")
 
 #reverse for loop
-user="sruthi"
-for i in range(4,-1,-1):
-    print(i,"->",user[i])
-#palindrome
-user="mam"
-for i in range(2,-1,-1):
-    print(i,"->",user[i])
+# user="sruthi"
+# for i in range(4,-1,-1):
+#     print(i,"->",user[i])
+# #palindrome
+# user="mam"
+# for i in range(2,-1,-1):
+#     print(i,"->",user[i])
 
-user="hello"
-ans=""
-for i in range(4,-1,-1):
-    ch=user[i]
-    ans=ans+ch
-    print(ch)
+# user="hello"
+# ans=""
+# for i in range(4,-1,-1):
+#     ch=user[i]
+#     ans=ans+ch
+#     print(ch)
 
-#rev
-user="hello"
-rev=""
-for i in range(4,-1,-1):
-    ch=user[i]
-    rev=rev+ch
-print(rev)
-if user==rev:
-    print("yes it is palindrome")
-else:
-    print("it is not a palindrome")
+# #rev
+# user="hello"
+# rev=""
+# for i in range(4,-1,-1):
+#     ch=user[i]
+#     rev=rev+ch
+# print(rev)
+# if user==rev:
+#     print("yes it is palindrome")
+# else:
+#     print("it is not a palindrome")
 
-user="madam"
-rev=""
-for i in range(len(user)-1,-1,-1):
-    ch=user[i]
-    rev=rev+ch
-print(rev)
-if user==rev:
-    print("yes it is palindrome")
-else:
-    print("it is not a palindrome")
+# user="madam"
+# rev=""
+# for i in range(len(user)-1,-1,-1):
+#     ch=user[i]
+#     rev=rev+ch
+# print(rev)
+# if user==rev:
+#     print("yes it is palindrome")
+# else:
+#     print("it is not a palindrome")
 
+# double for loop or nested
+# for i in range(3): #outer for loop
+#     for j in range(5): #inner for loop
+#         print(i,"->",j)
+
+# finding highest number in a list
+# nums=[6,8,1,4,9,10,20,100,32,56,76,23,54,1]
+# n=len(nums)
+# print(n)
+# max=nums[0]
+# for i in range(n):
+#     for j in range(n-1):
+#         #print(nums[i],"->",nums[j])
+#         if(nums[j]>=max):
+#             max=nums[j]
+#             #break
+# print(max)
+
+#break statement
+nums=1,2,3,4,5,6,7,8,9,10
+for i in range(len(nums)):
+    print(nums[i])
+    if nums[i]==5:
+        break
