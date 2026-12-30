@@ -1,6 +1,23 @@
-#  PROBLEMS
+# #  PROBLEMS
+# nums2=[1,2,3,4,5,6,7,8,9,10]
+# for i in range(len(nums2)):
+#     if nums2[i]%2==0:
+#         print(nums2[i],"is even")
+#     else:
+#         print(nums2[i],"is odd")
 
-
+# name="madam"
+# n=len(name)
+# rev=" "
+# for i in range(n-1,-1,-1):
+#     rev=rev+name[i]
+# print(rev)
+# if (name==rev):
+#     print(name,"is palindrome")
+# else:
+#     print(name,"is not a palindrome")
+# # according to above similar problems give me 30 questions which only use datatypes,
+# #  operators, conditional statements, single for loop, without answers.
 
 # 1. to find positive and negative numbers.
 n=[1,-1,2,-2,3,-3]

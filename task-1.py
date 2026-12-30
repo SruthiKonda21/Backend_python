@@ -8,7 +8,7 @@
 # operators and conditional statements. give me 10-15 questions without answers.
     
 # 1. positive , negative or zero
-# n = int(input("Enter a numbers: "))
+# n = int(input("Enter numbers: "))
 # if (n>0):
 #     print(n,"->","positive")
 # elif(n<0):
